@@ -1,0 +1,6 @@
+{
+  "name": "MJ Happy Healthcare ERP",
+  "description": "Enterprise Pharmaceutical ERP & CRM workspace covering master sales dashboards, distribution hierarchies, CRM pipeline tracking, dynamic ordering, and a zero-latency compliant wholesale billing terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
